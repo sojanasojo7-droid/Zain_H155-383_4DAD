@@ -50,4 +50,4 @@ Select-WiFi
 
 ## show WiFi password 
 
-Zain_H155-383_4DAD
+Zain_H155-383_4DAD.
