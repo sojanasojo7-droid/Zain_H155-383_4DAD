@@ -1,4 +1,4 @@
-# WiFi-Password Zain_H155-383_4DAD
+Fast-Attack # WiFi-Password Zain_H155-383_4DAD
 
 People ask you for the Wi-Fi password.Show  quickly. **Windows only**.
 
